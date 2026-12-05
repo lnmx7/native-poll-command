@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/native-poll-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Poll` `Native Poll` `Voting` `Community` `Bot` `Code`
 
 ## 🚀 Setup
