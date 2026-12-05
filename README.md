@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/native-poll-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Poll` `Native Poll` `Voting` `Community` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Poll` `Native Poll` `Voting` `Community` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `poll.js` file inside the `commands` folder
