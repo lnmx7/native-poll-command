@@ -2,7 +2,7 @@
 
 > A /poll slash command that posts a native Discord poll (the same feature as the official polls) with a question, up to 4 options, a length in hours and a multi-select option. Voting and results are handled by Discord itself, so no database is needed.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/native-poll-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/native-poll-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Poll` `Native Poll` `Voting` `Community` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`poll.js`](poll.js).
 أمر سلاش /poll ينشر استطلاع ديسكورد الأصلي (نفس ميزة الاستطلاعات الرسمية) بسؤال وحتى 4 خيارات ومدة بالساعات وخيار اختيار متعدد، والتصويت والنتائج يديرها ديسكورد نفسه بدون قاعدة بيانات.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/native-poll-command/releases)
